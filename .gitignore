@@ -1,0 +1,17 @@
+activity5.poo/build/
+activity5.poo/dist/
+*.class
+*.jar
+*.war
+*.ear
+
+activity5.poo/nbproject/private/
+**/nbproject/private/
+
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
